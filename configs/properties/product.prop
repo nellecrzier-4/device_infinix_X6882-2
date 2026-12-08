@@ -14,6 +14,9 @@ bluetooth.profile.pan.panu.enabled=true
 bluetooth.profile.pbap.server.enabled=true
 bluetooth.profile.sap.server.enabled=true
 
+# eBPF
+ro.bpf.kver_override=5.15.208
+
 # LMKD
 ro.lmk.kill_heaviest_task=false
 ro.lmk.use_psi=true
