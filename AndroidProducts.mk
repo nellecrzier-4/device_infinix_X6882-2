@@ -1,7 +1,7 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_X6882.mk
+    $(LOCAL_DIR)/halcyon_X6882.mk
+
+COMMON_LUNCH_CHOICES := \
+    halcyon_X6882-cp2a-user \
+    halcyon_X6882-cp2a-userdebug \
+    halcyon_X6882-cp2a-eng
