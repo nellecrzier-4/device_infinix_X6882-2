@@ -249,3 +249,5 @@ TARGET_KERNEL_SOURCE := $(KERNEL_PATH)/kernel-headers
 
 # Inherit the proprietary files
 include vendor/infinix/X6882/BoardConfigVendor.mk
+
+TARGET_USES_VULKAN := true
