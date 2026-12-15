@@ -171,7 +171,11 @@ on property:sys.boot_completed=1
     write /proc/sys/kernel/sched_util_clamp_min_rt_default 96
 
     # Configure DVFS
-    write /sys/kernel/ged/hal/dvfs_margin_value 130
+    write /sys/kernel/ged/hal/dvfs_margin_value 160
+    write /sys/module/ged/parameters/ged_boost_enable 1
+    write /sys/module/ged/parameters/boost_gpu_enable 1
+    write /sys/module/ged/parameters/gx_boost_on 1
+    write /sys/module/ged/parameters/gx_game_mode 1
 
     # PowerHAL
     chown system system /sys/kernel/ged/hal/custom_boost_gpu_freq
