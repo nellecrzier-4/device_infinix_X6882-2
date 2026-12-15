@@ -353,3 +353,4 @@ ro.hwui.text_small_cache_height=2048
 ro.hwui.text_large_cache_width=4096
 ro.hwui.text_large_cache_height=2048
 vendor.powerhal.interaction.max=3000
+ro.launcher.blur.appLaunch=0
