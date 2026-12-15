@@ -331,3 +331,6 @@ ro.zram.first_wb_delay_mins=180
 ro.zram.periodic_wb_delay_hours=24
 debug.renderengine.backend=skiaglthreaded
 debug.hwui.renderer=skiagl
+debug.sf.region_sampling_duration_ns=8333333
+debug.sf.region_sampling_period_ns=99999984
+debug.sf.region_sampling_timer_timeout_ns=99999984
