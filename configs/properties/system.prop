@@ -72,3 +72,6 @@ ro.sys.usb.charging.only=yes
 ro.sys.usb.mtp.whql.enable=0
 ro.sys.usb.storage.type=mtp
 ro.usb.connect.keycodes=100,200
+
+# Activity animation performance override
+persist.sys.activity_anim_perf_override=true
